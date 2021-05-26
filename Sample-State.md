@@ -41,7 +41,7 @@
     genre: {
       1: {
         id: 1,
-        name: Superheros
+        name: Superheroes
       },
       2: {
         id: 2,
