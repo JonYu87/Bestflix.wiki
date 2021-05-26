@@ -9,8 +9,8 @@
 | `email`  	| string  	|  not null, unique, indexed 	|
 | `password digest`  	| string  	|  not null	|
 | `session token`  	| string  	|  not null	|
-| `created at`  	| datetime  	|  not null	|
-| `updated at`  	| datetime  	|  not null	|
+| `created_at`  	| datetime  	|  not null	|
+| `updated_at`  	| datetime  	|  not null	|
 * index on username, unique: true
 * index on email, unique: true
 * index on session_token, unique: true
@@ -25,8 +25,8 @@
 | `duration` 	| integer  	|  not null	|
 | `year`  	| integer  	|  not null	|
 | `genre_id`  	| integer  	|  not null, indexed	|
-| `created at`  	| datetime  	|  not null	|
-| `updated at`  	| datetime  	|  not null	|
+| `created_at`  	| datetime  	|  not null	|
+| `updated_at`  	| datetime  	|  not null	|
 * index on `title`
 * will belong to a `genre`
 
@@ -36,8 +36,8 @@
 |---	|---	|---	|
 | `id`  	| integer  	|  not null, primary key 	|
 | `name`  	| string  	|  not null, unique, indexed 	|
-| `created at`  	| datetime  	|  not null	|
-| `updated at`  	| datetime  	|  not null	|
+| `created_at`  	| datetime  	|  not null	|
+| `updated_at`  	| datetime  	|  not null	|
 * index and uniqueness on `name`
 
 
