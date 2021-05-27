@@ -40,5 +40,16 @@
 | `updated_at`  	| datetime  	|  not null	|
 * index and uniqueness on `name`
 
+## `MyList`
+
+| **Column name**   	| **Data Type**  	| **Details**  	|
+|---	|---	|---	|
+| `id`  	| integer  	|  not null, primary key 	|
+| `video_id`  	| integer  	|  not null	|
+| `user_id`  	| integer  	|  not null	|
+| `created_at`  	| datetime  	|  not null	|
+| `updated_at`  	| datetime  	|  not null	|
+* This will allow the user to have a list of their favorite movies
+
 
 
