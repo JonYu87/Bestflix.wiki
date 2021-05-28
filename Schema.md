@@ -24,7 +24,6 @@
 | `description` 	| string  	|  not null	|
 | `duration` 	| integer  	|  not null	|
 | `year`  	| integer  	|  not null	|
-| `genre_id`  	| integer  	|  not null, indexed	|
 | `created_at`  	| datetime  	|  not null	|
 | `updated_at`  	| datetime  	|  not null	|
 * index on `title`
@@ -39,6 +38,17 @@
 | `created_at`  	| datetime  	|  not null	|
 | `updated_at`  	| datetime  	|  not null	|
 * index and uniqueness on `name`
+
+## `VideoGenres`
+
+| **Column name**   	| **Data Type**  	| **Details**  	|
+|---	|---	|---	|
+| `id`  	| integer  	|  not null, primary key 	|
+| `genre_id`  	| string  	|  not null 	|
+| `video_id`  	| string  	|  not null	|
+| `created_at`  	| datetime  	|  not null	|
+| `updated_at`  	| datetime  	|  not null	|
+* joins table for videos with multiple genres
 
 ## `MyList`
 
