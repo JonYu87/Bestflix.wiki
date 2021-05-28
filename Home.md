@@ -6,3 +6,4 @@ Welcome to the Bestflix wiki!
 * [Schema](https://github.com/JonYu87/Bestflix/wiki/Schema)
 * [Sample State](https://github.com/JonYu87/Bestflix/wiki/Sample-State)
 * [Backend Routes](https://github.com/JonYu87/Bestflix/wiki/Backend-Routes)
+* [Frontend Routes](https://github.com/JonYu87/Bestflix/wiki/Frontend-Routes)
