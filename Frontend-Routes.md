@@ -1,16 +1,16 @@
-* /
+* `/`
   * `Home Page`
-* /login
+* `/login`
   * `SessionForm`
-* /signup
+* `/signup`
   * `SessionForm`
-* /browse
+* `/browse`
   * `VideoIndex`
     * `VideoIndexItem`
-* /genre
+* `/genre`
   * `GenreIndex`
     * `GenreIndexItem`
-* /user/:user_id/myList
+* `/user/:user_id/myList`
   * `myList`
 
   
