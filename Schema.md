@@ -8,7 +8,7 @@
 | `username`  	| string  	|  not null, unique, indexed 	|
 | `email`  	| string  	|  not null, unique, indexed 	|
 | `password digest`  	| string  	|  not null	|
-| `session token`  	| string  	|  not null	|
+| `session token`  	| string  	|  not null, unique, indexed	|
 | `created_at`  	| datetime  	|  not null	|
 | `updated_at`  	| datetime  	|  not null	|
 * index on username, unique: true
