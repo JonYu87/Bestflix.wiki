@@ -25,5 +25,4 @@ Bestflix, a Netflix clone, is an online streaming platform that allows users to 
    * Logged in user should have the ability to create, read, update or delete their favorite movies on a favorites list 
 
 ### Bonuses if time permits 
-   * Comments, users should have the ability to leave comments on videos (reviews maybe?)
    * A user can have multiple profiles each with their own favorites list/access (possible parental controls)
