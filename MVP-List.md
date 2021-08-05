@@ -19,7 +19,7 @@ Bestflix, a Netflix clone, is an online streaming platform that allows users to 
    * Genres should be able to be displayed with corresponding videos then listed under genre 
 
 ## 6. Search (2 days)
-   * Logged in user should have the ability to search by genre or movie title
+   * Logged in user should have the ability to search by movie title
 
 ## 7. MyList (2-3 days)
    * Logged in user should have the ability to create, read, update or delete their favorite movies on a favorites list 
